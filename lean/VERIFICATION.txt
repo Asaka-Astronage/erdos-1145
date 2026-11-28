@@ -1,0 +1,24 @@
+2026-11-28 JST
+Lean v4.37.0-rc1, mathlib 31ce06eaadf4a200c0e1407c5f10953cf606b8f8
+
+Clean build of all 27 local Lean modules with pinned cached dependencies. No project .olean files were reused.
+Build completed successfully.
+
+'Erdos1145.Construction.A_infinite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1145.Construction.B_infinite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1145.Construction.rank_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1145.Construction.eventual_coverage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1145.Construction.near_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1145.Construction.Far.far_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1145.Construction.representation_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1145.Construction.erdos_sarkozy_counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1145.not_erdos1145Prop' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+leanchecker replay of GlobalProof and FormalStatement completed.
+lean4lean independently checked the transitive proof closure exported for
+Erdos1145.not_erdos1145Prop, Erdos1145.Construction.erdos_sarkozy_counterexample,
+and Erdos1145.Construction.representation_bound.
+checked 15391 declarations
+
+Compared the source definitions of indicatorOne, sumConv and Erdos1145Prop
+with google-deepmind/formal-conjectures at ea8e3e198ded6fc73efb7f5653b74b28ac4ae1a8.
