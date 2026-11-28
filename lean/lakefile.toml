@@ -1,0 +1,12 @@
+name = "erdos1145"
+version = "0.1.0"
+defaultTargets = ["GlobalProof"]
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.37.0-rc1"
+
+[[lean_lib]]
+name = "GlobalProof"
+roots = ["Adjacent", "Cofinite", "Construction", "CoverageFilter", "CoverageInterval", "CoverageSlopes", "DigitSplit", "FarFold", "FarGeometry", "FarRecovery", "FarTotal", "FarTag", "FixedPair", "GlobalProof", "FormalStatement", "JumpCount", "NearbyBridge", "NearbyCount", "NearbyEstimates", "NearbyScales", "NearbyActual", "NearbyTotal", "NearbyWidth", "RankLimit", "Representations", "SameBlock", "TagDensity"]
