@@ -31,3 +31,8 @@ With Elan installed, run `lake update`, `lake exe cache get`, and
 Both drafts were developed with Codex and reviewed with ChatGPT. They use the same [finite basis and point selection](POINT-SELECTION.md). Lean verification applies to the fixed-exponent existence theorem above. The quantitative refinements are written proofs with AI review. For the fixed-precision calculation, run `python3 -B check_schedule.py` and compare the output with [the rational certificate table](schedule_bounds.csv). The table covers selected values of the precision parameter. External mathematical review is pending.
 
 The starting point is the earlier counterexample of Howe, Huffman, Kohlmeyer, and Kruer, with the rank gap bounded by $5\sqrt{b_m}$. Plasma AI's related path-shell construction is discussed in the repository's prior-work notes. [Howe et al.](https://hexagonmath.org/2611.00758v1) · [Plasma AI](https://github.com/plasma-ai/erdos/blob/main/wiki/research/erdos_1145/monotone_path_shells.md)
+
+
+## A necessary condition at rank gap one
+
+If a cofinite pair has rank gap at most one and at most four ordered representations at each sum, a positive lower density of sums must have four representations entirely from four ranks whose entries are isolated in both sets. No representation of either adjacent sum uses those ranks. The finite inequality has been checked in Lean. [Written proof and reproduction](JOINT-ISOLATION.md)
