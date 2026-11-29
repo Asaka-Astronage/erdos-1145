@@ -39,3 +39,7 @@ To select a particular Lean installation, use `python3 check.py --lean /path/to/
 The second command runs the original finite test suite with its fixed random seed. It includes 24 folding cases, 14 explicit sums checked by membership in the literal construction, signed carries, quotient identities, tag estimates and paired ordering.
 
 To replay the compiled declarations in the Lean kernel, add `--checker /path/to/matching/leanchecker` to the first command. Add `--independent` to run the bundled exporter and check the exported theorem dependencies with lean4lean. The [audit report](AUDIT.md) records the source comparison and the scope of the reproduction.
+
+## Fixed-start finite computations
+
+Two finite rank-gap calculations include explicit witnesses and reproducible search programs. [Fixed-start bounds at width one](FIXED-START-WIDTH-ONE.md)
