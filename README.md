@@ -27,3 +27,5 @@ The [separate working draft on arbitrarily small square-root coefficients](RESEA
 [Problem statement](https://www.erdosproblems.com/1145)
 
 [Working manuscripts, proofs, certificates, prior work and verification status](WORKING-NOTES.md)
+
+[Rational certificates for bounded rank displacement at caps five and seven](working-notes/bilinear-certificates/README.md)

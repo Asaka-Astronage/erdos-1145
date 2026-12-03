@@ -1,0 +1,13 @@
+=== STANDALONE PURE-FRACTION RE-VERIFICATION OF bilinear_certs.json ===
+  [PASS] K5_deg2 : kappa(R=1.0300) approx. 1.02919146  (c0=0.9999008, B_eff=1.04015931, odd_eff=0.01064840)
+  [PASS] K5_deg3 : kappa(R=1.0300) approx. 1.02962049  (c0=0.9999085, B_eff=1.04260893, odd_eff=0.01261013)
+  [PASS] K7_deg2 : kappa(R=0.0100) approx. 1.07866350  (c0=0.9998961, B_eff=1.08592127, odd_eff=0.72577697)
+  [PASS] R8_deg2 : kappa(R=8.0000) approx. 1.01219895  (c0=0.9999076, B_eff=1.01785947, odd_eff=0.00070757)
+  [PASS] R8_deg3 : kappa(R=8.0000) approx. 1.01117749  (c0=0.9995542, B_eff=1.01806244, odd_eff=0.00086062)
+
+  EXACT RATIONAL K <= 5 BOUND (K5_deg3):
+    Cap-five coefficient approx. 0.8296343953  (< 0.829635)
+
+  EXACT RATIONAL K <= 7 PERTURBATION THRESHOLD (K7_deg2, 2+2 rows):
+    Conditional cap-seven coefficient approx. 0.9987350847  (< 0.998736)
+  All five rational matrix certificates and both coefficient bounds passed.

@@ -17,3 +17,5 @@ Each entry links to its mathematical argument or computation. The notes record t
 - [有限化と開始点](working-notes/rank-distance-one/ENCODING.md). 最大表示数4・順位差1の有限証人。正整数で 2 から 561 まで被覆。
 
 上の補遺で格・ChatGPT 査読・独立検査・Lean の記載がない項目は、その段階を確認できていない。文献と仮定は各本文に示す。
+
+[Rational certificates for bounded rank displacement at caps five and seven](working-notes/bilinear-certificates/README.md)
