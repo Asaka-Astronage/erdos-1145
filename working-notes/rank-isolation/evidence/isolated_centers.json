@@ -1,0 +1,283 @@
+{
+ "exchange41": {
+  "normalized_endpoint": 536,
+  "count": {
+   "four": 2,
+   "four_extra": 2
+  },
+  "minimum_extra_distribution": {
+   "4": 1,
+   "5": 1
+  },
+  "example_zero_based": {
+   "four_extra": {
+    "normalized_center": 360,
+    "rank_pairs": [
+     [
+      [
+       11,
+       30
+      ],
+      [
+       18,
+       27
+      ],
+      [
+       20,
+       25
+      ],
+      [
+       31,
+       6
+      ]
+     ],
+     [
+      [
+       15,
+       29
+      ],
+      [
+       17,
+       28
+      ],
+      [
+       28,
+       17
+      ],
+      [
+       29,
+       15
+      ]
+     ],
+     [
+      [
+       27,
+       18
+      ],
+      [
+       30,
+       11
+      ]
+     ]
+    ]
+   }
+  }
+ },
+ "exchange42": {
+  "normalized_endpoint": 849,
+  "count": {
+   "four": 1,
+   "neighbor_single": 1
+  },
+  "minimum_extra_distribution": {},
+  "example_zero_based": {}
+ },
+ "walk42.best": {
+  "normalized_endpoint": 856,
+  "count": {
+   "four": 1,
+   "neighbor_single": 1
+  },
+  "minimum_extra_distribution": {},
+  "example_zero_based": {}
+ },
+ "exchange51": {
+  "normalized_endpoint": 1189,
+  "count": {
+   "four": 4,
+   "neighbor_single": 1,
+   "four_extra": 3
+  },
+  "minimum_extra_distribution": {
+   "5": 2,
+   "4": 1
+  },
+  "example_zero_based": {
+   "four_extra": {
+    "normalized_center": 455,
+    "rank_pairs": [
+     [
+      [
+       1,
+       41
+      ],
+      [
+       13,
+       40
+      ],
+      [
+       39,
+       18
+      ],
+      [
+       40,
+       13
+      ],
+      [
+       41,
+       0
+      ]
+     ],
+     [
+      [
+       25,
+       35
+      ],
+      [
+       30,
+       31
+      ],
+      [
+       31,
+       30
+      ],
+      [
+       35,
+       25
+      ]
+     ],
+     [
+      [
+       33,
+       28
+      ],
+      [
+       41,
+       1
+      ]
+     ]
+    ]
+   }
+  }
+ },
+ "improved51": {
+  "normalized_endpoint": 1200,
+  "count": {
+   "four": 7,
+   "neighbor_single": 5,
+   "four_extra": 2
+  },
+  "minimum_extra_distribution": {
+   "6": 1,
+   "4": 1
+  },
+  "example_zero_based": {
+   "four_extra": {
+    "normalized_center": 357,
+    "rank_pairs": [
+     [
+      [
+       25,
+       30
+      ],
+      [
+       30,
+       25
+      ],
+      [
+       36,
+       2
+      ]
+     ],
+     [
+      [
+       14,
+       35
+      ],
+      [
+       26,
+       28
+      ],
+      [
+       28,
+       26
+      ],
+      [
+       35,
+       14
+      ]
+     ],
+     [
+      [
+       3,
+       36
+      ],
+      [
+       33,
+       21
+      ],
+      [
+       37,
+       0
+      ]
+     ]
+    ]
+   }
+  }
+ },
+ "walk51.best": {
+  "normalized_endpoint": 1215,
+  "count": {
+   "four": 6,
+   "neighbor_single": 4,
+   "four_extra": 2
+  },
+  "minimum_extra_distribution": {
+   "6": 1,
+   "4": 1
+  },
+  "example_zero_based": {
+   "four_extra": {
+    "normalized_center": 357,
+    "rank_pairs": [
+     [
+      [
+       25,
+       30
+      ],
+      [
+       30,
+       25
+      ],
+      [
+       36,
+       2
+      ]
+     ],
+     [
+      [
+       14,
+       35
+      ],
+      [
+       26,
+       28
+      ],
+      [
+       28,
+       26
+      ],
+      [
+       35,
+       14
+      ]
+     ],
+     [
+      [
+       3,
+       36
+      ],
+      [
+       33,
+       21
+      ],
+      [
+       37,
+       0
+      ]
+     ]
+    ]
+   }
+  }
+ }
+}

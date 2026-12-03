@@ -1,0 +1,5 @@
+11 43 directions 44 max_in_one_graph 5 charts_at_least 3
+17 67 directions 68 max_in_one_graph 6 charts_at_least 3
+23 89 directions 90 max_in_one_graph 7 charts_at_least 4
+41 163 directions 1 max_in_one_graph 6 charts_at_least 7
+large H 3490731829166 boxes 12185208703150299572381983 T 41091951729781739854077500 carry_range (-23, 0) charts_raw_at_least 43130197515 translated_at_least 21565098758

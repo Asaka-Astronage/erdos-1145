@@ -1,0 +1,12 @@
+direction 0 each_x_min 343 multiplier 5 binary_mask 94
+direction 1 each_x_min 343 multiplier 5 binary_mask 217
+direction 2 each_x_min 343 multiplier 5 binary_mask 225
+direction 3 each_x_min 343 multiplier 5 binary_mask 58
+direction 4 each_x_min 342 multiplier 5 binary_mask 1697
+direction 5 each_x_min 344 multiplier 5 binary_mask 30
+direction 6 each_x_min 342 multiplier 5 binary_mask 1077
+direction 7 each_x_min 344 multiplier 5 binary_mask 142
+direction 8 each_x_min 342 multiplier 5 binary_mask 405
+direction 9 each_x_min 342 multiplier 5 binary_mask 1294
+direction 10 each_x_min 343 multiplier 5 binary_mask 390
+direction 11 each_x_min 343 multiplier 5 binary_mask 156

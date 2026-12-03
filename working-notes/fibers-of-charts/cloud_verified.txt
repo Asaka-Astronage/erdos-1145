@@ -1,0 +1,4 @@
+verified 3980 961 1 0 381 mean_mass 3824780
+verified 3980 961 1 11 350 mean_mass 3824780
+verified 3980 961 5 94 343 mean_mass 3824780
+verified 3980 961 5 1697 342 mean_mass 3824780

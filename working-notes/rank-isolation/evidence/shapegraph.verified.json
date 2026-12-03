@@ -1,0 +1,1 @@
+[{"d": 1, "types": 6, "tested_pairs": 15, "compatible": 6, "all_subsets": 15, "maximal": 2}, {"d": 2, "types": 22, "tested_pairs": 231, "compatible": 136, "all_subsets": 2669, "maximal": 24}]

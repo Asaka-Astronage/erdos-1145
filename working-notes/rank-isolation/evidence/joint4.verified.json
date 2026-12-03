@@ -1,0 +1,1 @@
+{"three_rank_words": 27, "outer_tests": 42, "states": 54, "positive_edges": 121, "zero_edges": 4, "penalty": 720, "matrix": [[360, 32, -2, -300], [32, 360, -300, -2], [-2, -300, 360, 32], [-300, -2, 32, 360]], "eigenvalues": [90, 694, 626, 30], "variance_gap": "9/400"}

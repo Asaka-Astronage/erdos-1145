@@ -1,0 +1,5 @@
+phase1,phase2,phase3,total_peak,cross_peak,same_peak,holes,rank_max,sqrt_box_peak
+0,0,0,750,458,460,0,6,9
+6,14,32,706,448,458,0,6,9
+1,3,46,774,445,458,0,6,9
+5,11,22,718,434,462,0,6,9

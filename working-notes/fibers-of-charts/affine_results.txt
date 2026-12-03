@@ -1,0 +1,7 @@
+finite 11 1 M 121 U 31 vector_minmax 1 12 C 53 cyclic_minmax 15 34
+finite 17 1 M 289 U 49 vector_minmax 1 13 C 87 cyclic_minmax 12 40
+finite 11 2 M 14641 U 961 vector_minmax 1 144 C 6144 cyclic_minmax 2146 3005
+two_integer_stages N 6093 coverage (1936, 13872) holes 0 peak 2784 ordered_second_sum 66982578089 ordered_third_sum 133877529627567
+80_orientations line hits_to_frequency [(0, 40), (1, 29), (2, 7), (3, 4)]
+80_orientations plane hits_to_frequency [(0, 4), (1, 14), (2, 16), (3, 25), (4, 10), (5, 9), (6, 1), (8, 1)]
+80_orientations scattered hits_to_frequency [(0, 2), (1, 12), (2, 25), (3, 15), (4, 12), (5, 7), (6, 4), (7, 2), (8, 1)]
