@@ -1,0 +1,14 @@
+{
+ "K": 5,
+ "d": 1,
+ "T": 1216,
+ "h": 5,
+ "domain": 3304,
+ "deletions": 8936928,
+ "optimistic_pass": 1643,
+ "nodes": 1643,
+ "seconds": 74.0545,
+ "status": "UNSAT",
+ "A": [],
+ "B": []
+}

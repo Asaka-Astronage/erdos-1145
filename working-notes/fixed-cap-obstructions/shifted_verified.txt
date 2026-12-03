@@ -1,0 +1,9 @@
+all small horizontal sums and vertical residues checked
+79 shift -1 seed 224 exact 225 510
+85 shift -1 seed 64 exact 64 2280
+139 shift -1 seed 64 exact 64 5022
+154 shift -1 seed 64 exact 66 5872
+205 shift -1 seed 64 exact 64 50176
+242 shift -1 seed 40 exact 40 2068
+316 shift -1 seed 260 exact 261 24052
+611 shift -1 seed 252 at_least 252

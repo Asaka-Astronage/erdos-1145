@@ -1,0 +1,206 @@
+[
+ {
+  "types": [
+   0,
+   1,
+   7,
+   18
+  ],
+  "states": 1205,
+  "positive_edges": 3647,
+  "recurrent_edges": 3536,
+  "can_double": [
+   0,
+   1,
+   7,
+   18
+  ]
+ },
+ {
+  "types": [
+   0,
+   3,
+   9,
+   15
+  ],
+  "states": 2287,
+  "positive_edges": 7286,
+  "recurrent_edges": 7201,
+  "can_double": [
+   0,
+   3,
+   9,
+   15
+  ]
+ },
+ {
+  "types": [
+   5,
+   10,
+   13,
+   19
+  ],
+  "states": 2287,
+  "positive_edges": 7286,
+  "recurrent_edges": 7201,
+  "can_double": [
+   5,
+   10,
+   13,
+   19
+  ]
+ },
+ {
+  "types": [
+   6,
+   10,
+   12,
+   14
+  ],
+  "states": 995,
+  "positive_edges": 3041,
+  "recurrent_edges": 3009,
+  "can_double": [
+   6,
+   10,
+   12,
+   14
+  ]
+ },
+ {
+  "types": [
+   8,
+   11,
+   14,
+   17
+  ],
+  "states": 777,
+  "positive_edges": 2387,
+  "recurrent_edges": 2362,
+  "can_double": [
+   8,
+   11,
+   14,
+   17
+  ]
+ },
+ {
+  "types": [
+   2,
+   11,
+   13,
+   16
+  ],
+  "states": 1205,
+  "positive_edges": 3647,
+  "recurrent_edges": 3536,
+  "can_double": [
+   2,
+   11,
+   13,
+   16
+  ]
+ },
+ {
+  "types": [
+   3,
+   11,
+   12,
+   15
+  ],
+  "states": 2128,
+  "positive_edges": 5838,
+  "recurrent_edges": 5754,
+  "can_double": [
+   3,
+   11,
+   12,
+   15
+  ]
+ },
+ {
+  "types": [
+   1,
+   12,
+   16,
+   18
+  ],
+  "states": 940,
+  "positive_edges": 2894,
+  "recurrent_edges": 2835,
+  "can_double": [
+   1,
+   12,
+   16,
+   18
+  ]
+ },
+ {
+  "types": [
+   6,
+   7,
+   8,
+   14
+  ],
+  "states": 777,
+  "positive_edges": 2387,
+  "recurrent_edges": 2362,
+  "can_double": [
+   6,
+   7,
+   8,
+   14
+  ]
+ },
+ {
+  "types": [
+   1,
+   2,
+   4,
+   16
+  ],
+  "states": 940,
+  "positive_edges": 2894,
+  "recurrent_edges": 2835,
+  "can_double": [
+   1,
+   2,
+   4,
+   16
+  ]
+ },
+ {
+  "types": [
+   4,
+   8,
+   9,
+   17
+  ],
+  "states": 995,
+  "positive_edges": 3041,
+  "recurrent_edges": 3009,
+  "can_double": [
+   4,
+   8,
+   9,
+   17
+  ]
+ },
+ {
+  "types": [
+   4,
+   5,
+   7,
+   19
+  ],
+  "states": 2128,
+  "positive_edges": 5838,
+  "recurrent_edges": 5754,
+  "can_double": [
+   4,
+   5,
+   7,
+   19
+  ]
+ }
+]

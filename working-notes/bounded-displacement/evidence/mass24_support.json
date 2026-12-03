@@ -1,0 +1,16 @@
+{
+ "q64": {
+  "in H4": 8,
+  "disjoint split": 1950,
+  "three-term progression": 90
+ },
+ "q68": {
+  "in H4": 8,
+  "disjoint split": 2208,
+  "three-term progression": 96
+ },
+ "weight5": {
+  "cases": 624,
+  "min": "3/5"
+ }
+}

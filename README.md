@@ -25,3 +25,5 @@ Run the full check with `cd lean && python3 verify.py --independent`. The histor
 The [separate working draft on arbitrarily small square-root coefficients](RESEARCH-2026-11-28.md) states its verification status and its relation to the earlier result.
 
 [Problem statement](https://www.erdosproblems.com/1145)
+
+[Working manuscripts, proofs, certificates, prior work and verification status](WORKING-NOTES.md)

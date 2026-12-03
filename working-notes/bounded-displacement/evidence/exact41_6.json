@@ -1,0 +1,15 @@
+{
+ "K": 4,
+ "d": 1,
+ "T": 537,
+ "h": 6,
+ "domain": 1615,
+ "minimal_masks": 3950007,
+ "deletions": 3838380,
+ "possible": 3813368,
+ "nodes": 35821060,
+ "seconds": 439.039,
+ "status": "UNSAT",
+ "A": [],
+ "B": []
+}

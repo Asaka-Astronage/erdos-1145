@@ -1,0 +1,1129 @@
+{
+ "cliques": [
+  [
+   0,
+   1,
+   7,
+   18
+  ],
+  [
+   0,
+   3,
+   9,
+   15
+  ],
+  [
+   5,
+   10,
+   13,
+   19
+  ],
+  [
+   6,
+   10,
+   12,
+   14
+  ],
+  [
+   8,
+   11,
+   14,
+   17
+  ],
+  [
+   2,
+   11,
+   13,
+   16
+  ],
+  [
+   3,
+   11,
+   12,
+   15
+  ],
+  [
+   1,
+   12,
+   16,
+   18
+  ],
+  [
+   6,
+   7,
+   8,
+   14
+  ],
+  [
+   1,
+   2,
+   4,
+   16
+  ],
+  [
+   4,
+   8,
+   9,
+   17
+  ],
+  [
+   4,
+   5,
+   7,
+   19
+  ]
+ ],
+ "block_rows": [
+  {
+   "s": 0,
+   "clique": 0,
+   "types": [
+    0,
+    1,
+    7,
+    18
+   ],
+   "positive_endpoint": 311,
+   "status": "TIMEOUT",
+   "rank_nodes": 42827776,
+   "coordinate_nodes": null
+  },
+  {
+   "s": 0,
+   "clique": 1,
+   "types": [
+    0,
+    3,
+    9,
+    15
+   ],
+   "positive_endpoint": null,
+   "status": "exact",
+   "rank_nodes": 1,
+   "coordinate_nodes": 1
+  },
+  {
+   "s": 0,
+   "clique": 2,
+   "types": [
+    5,
+    10,
+    13,
+    19
+   ],
+   "positive_endpoint": null,
+   "status": "exact",
+   "rank_nodes": 1,
+   "coordinate_nodes": 1
+  },
+  {
+   "s": 0,
+   "clique": 3,
+   "types": [
+    6,
+    10,
+    12,
+    14
+   ],
+   "positive_endpoint": 3,
+   "status": "exact",
+   "rank_nodes": 2,
+   "coordinate_nodes": 3
+  },
+  {
+   "s": 0,
+   "clique": 4,
+   "types": [
+    8,
+    11,
+    14,
+    17
+   ],
+   "positive_endpoint": 241,
+   "status": "exact",
+   "rank_nodes": 4422774,
+   "coordinate_nodes": 102449347
+  },
+  {
+   "s": 0,
+   "clique": 5,
+   "types": [
+    2,
+    11,
+    13,
+    16
+   ],
+   "positive_endpoint": 299,
+   "status": "TIMEOUT",
+   "rank_nodes": 43728896,
+   "coordinate_nodes": null
+  },
+  {
+   "s": 0,
+   "clique": 6,
+   "types": [
+    3,
+    11,
+    12,
+    15
+   ],
+   "positive_endpoint": 264,
+   "status": "TIMEOUT",
+   "rank_nodes": 52772864,
+   "coordinate_nodes": null
+  },
+  {
+   "s": 0,
+   "clique": 7,
+   "types": [
+    1,
+    12,
+    16,
+    18
+   ],
+   "positive_endpoint": null,
+   "status": "exact",
+   "rank_nodes": 1,
+   "coordinate_nodes": 1
+  },
+  {
+   "s": 0,
+   "clique": 8,
+   "types": [
+    6,
+    7,
+    8,
+    14
+   ],
+   "positive_endpoint": 241,
+   "status": "exact",
+   "rank_nodes": 4422774,
+   "coordinate_nodes": 102449347
+  },
+  {
+   "s": 0,
+   "clique": 9,
+   "types": [
+    1,
+    2,
+    4,
+    16
+   ],
+   "positive_endpoint": null,
+   "status": "exact",
+   "rank_nodes": 1,
+   "coordinate_nodes": 1
+  },
+  {
+   "s": 0,
+   "clique": 10,
+   "types": [
+    4,
+    8,
+    9,
+    17
+   ],
+   "positive_endpoint": 3,
+   "status": "exact",
+   "rank_nodes": 2,
+   "coordinate_nodes": 3
+  },
+  {
+   "s": 0,
+   "clique": 11,
+   "types": [
+    4,
+    5,
+    7,
+    19
+   ],
+   "positive_endpoint": 264,
+   "status": "TIMEOUT",
+   "rank_nodes": 54034432,
+   "coordinate_nodes": null
+  },
+  {
+   "s": 1,
+   "clique": 0,
+   "types": [
+    0,
+    1,
+    7,
+    18
+   ],
+   "positive_endpoint": 311,
+   "status": "TIMEOUT",
+   "rank_nodes": 41795584,
+   "coordinate_nodes": null
+  },
+  {
+   "s": 1,
+   "clique": 1,
+   "types": [
+    0,
+    3,
+    9,
+    15
+   ],
+   "positive_endpoint": 348,
+   "status": "TIMEOUT",
+   "rank_nodes": 37748736,
+   "coordinate_nodes": null
+  },
+  {
+   "s": 1,
+   "clique": 2,
+   "types": [
+    5,
+    10,
+    13,
+    19
+   ],
+   "positive_endpoint": 361,
+   "status": "TIMEOUT",
+   "rank_nodes": 41893888,
+   "coordinate_nodes": null
+  },
+  {
+   "s": 1,
+   "clique": 3,
+   "types": [
+    6,
+    10,
+    12,
+    14
+   ],
+   "positive_endpoint": 300,
+   "status": "TIMEOUT",
+   "rank_nodes": 41107456,
+   "coordinate_nodes": null
+  },
+  {
+   "s": 1,
+   "clique": 4,
+   "types": [
+    8,
+    11,
+    14,
+    17
+   ],
+   "positive_endpoint": 241,
+   "status": "exact",
+   "rank_nodes": 4422775,
+   "coordinate_nodes": 102449351
+  },
+  {
+   "s": 1,
+   "clique": 5,
+   "types": [
+    2,
+    11,
+    13,
+    16
+   ],
+   "positive_endpoint": 299,
+   "status": "TIMEOUT",
+   "rank_nodes": 43237376,
+   "coordinate_nodes": null
+  },
+  {
+   "s": 1,
+   "clique": 6,
+   "types": [
+    3,
+    11,
+    12,
+    15
+   ],
+   "positive_endpoint": 264,
+   "status": "TIMEOUT",
+   "rank_nodes": 52674560,
+   "coordinate_nodes": null
+  },
+  {
+   "s": 1,
+   "clique": 7,
+   "types": [
+    1,
+    12,
+    16,
+    18
+   ],
+   "positive_endpoint": 242,
+   "status": "exact",
+   "rank_nodes": 4944292,
+   "coordinate_nodes": 141599385
+  },
+  {
+   "s": 1,
+   "clique": 8,
+   "types": [
+    6,
+    7,
+    8,
+    14
+   ],
+   "positive_endpoint": 241,
+   "status": "exact",
+   "rank_nodes": 4422775,
+   "coordinate_nodes": 102449351
+  },
+  {
+   "s": 1,
+   "clique": 9,
+   "types": [
+    1,
+    2,
+    4,
+    16
+   ],
+   "positive_endpoint": 242,
+   "status": "exact",
+   "rank_nodes": 4944292,
+   "coordinate_nodes": 141599385
+  },
+  {
+   "s": 1,
+   "clique": 10,
+   "types": [
+    4,
+    8,
+    9,
+    17
+   ],
+   "positive_endpoint": 308,
+   "status": "TIMEOUT",
+   "rank_nodes": 46432256,
+   "coordinate_nodes": null
+  },
+  {
+   "s": 1,
+   "clique": 11,
+   "types": [
+    4,
+    5,
+    7,
+    19
+   ],
+   "positive_endpoint": 264,
+   "status": "TIMEOUT",
+   "rank_nodes": 54280192,
+   "coordinate_nodes": null
+  },
+  {
+   "s": 2,
+   "clique": 0,
+   "types": [
+    0,
+    1,
+    7,
+    18
+   ],
+   "positive_endpoint": 301,
+   "status": "TIMEOUT",
+   "rank_nodes": 46137344,
+   "coordinate_nodes": null
+  },
+  {
+   "s": 2,
+   "clique": 1,
+   "types": [
+    0,
+    3,
+    9,
+    15
+   ],
+   "positive_endpoint": 337,
+   "status": "TIMEOUT",
+   "rank_nodes": 37584896,
+   "coordinate_nodes": null
+  },
+  {
+   "s": 2,
+   "clique": 2,
+   "types": [
+    5,
+    10,
+    13,
+    19
+   ],
+   "positive_endpoint": 361,
+   "status": "TIMEOUT",
+   "rank_nodes": 41779200,
+   "coordinate_nodes": null
+  },
+  {
+   "s": 2,
+   "clique": 3,
+   "types": [
+    6,
+    10,
+    12,
+    14
+   ],
+   "positive_endpoint": 300,
+   "status": "TIMEOUT",
+   "rank_nodes": 42041344,
+   "coordinate_nodes": null
+  },
+  {
+   "s": 2,
+   "clique": 4,
+   "types": [
+    8,
+    11,
+    14,
+    17
+   ],
+   "positive_endpoint": 243,
+   "status": "exact",
+   "rank_nodes": 8845548,
+   "coordinate_nodes": 209321472
+  },
+  {
+   "s": 2,
+   "clique": 5,
+   "types": [
+    2,
+    11,
+    13,
+    16
+   ],
+   "positive_endpoint": 299,
+   "status": "TIMEOUT",
+   "rank_nodes": 43581440,
+   "coordinate_nodes": null
+  },
+  {
+   "s": 2,
+   "clique": 6,
+   "types": [
+    3,
+    11,
+    12,
+    15
+   ],
+   "positive_endpoint": 264,
+   "status": "TIMEOUT",
+   "rank_nodes": 52723712,
+   "coordinate_nodes": null
+  },
+  {
+   "s": 2,
+   "clique": 7,
+   "types": [
+    1,
+    12,
+    16,
+    18
+   ],
+   "positive_endpoint": 242,
+   "status": "exact",
+   "rank_nodes": 4944295,
+   "coordinate_nodes": 141599395
+  },
+  {
+   "s": 2,
+   "clique": 8,
+   "types": [
+    6,
+    7,
+    8,
+    14
+   ],
+   "positive_endpoint": 243,
+   "status": "exact",
+   "rank_nodes": 8845548,
+   "coordinate_nodes": 209321472
+  },
+  {
+   "s": 2,
+   "clique": 9,
+   "types": [
+    1,
+    2,
+    4,
+    16
+   ],
+   "positive_endpoint": 242,
+   "status": "exact",
+   "rank_nodes": 4944295,
+   "coordinate_nodes": 141599395
+  },
+  {
+   "s": 2,
+   "clique": 10,
+   "types": [
+    4,
+    8,
+    9,
+    17
+   ],
+   "positive_endpoint": 308,
+   "status": "TIMEOUT",
+   "rank_nodes": 47005696,
+   "coordinate_nodes": null
+  },
+  {
+   "s": 2,
+   "clique": 11,
+   "types": [
+    4,
+    5,
+    7,
+    19
+   ],
+   "positive_endpoint": 264,
+   "status": "TIMEOUT",
+   "rank_nodes": 54378496,
+   "coordinate_nodes": null
+  },
+  {
+   "s": 3,
+   "clique": 0,
+   "types": [
+    0,
+    1,
+    7,
+    18
+   ],
+   "positive_endpoint": 301,
+   "status": "TIMEOUT",
+   "rank_nodes": 46497792,
+   "coordinate_nodes": null
+  },
+  {
+   "s": 3,
+   "clique": 1,
+   "types": [
+    0,
+    3,
+    9,
+    15
+   ],
+   "positive_endpoint": 337,
+   "status": "TIMEOUT",
+   "rank_nodes": 37765120,
+   "coordinate_nodes": null
+  },
+  {
+   "s": 3,
+   "clique": 2,
+   "types": [
+    5,
+    10,
+    13,
+    19
+   ],
+   "positive_endpoint": 361,
+   "status": "TIMEOUT",
+   "rank_nodes": 42893312,
+   "coordinate_nodes": null
+  },
+  {
+   "s": 3,
+   "clique": 3,
+   "types": [
+    6,
+    10,
+    12,
+    14
+   ],
+   "positive_endpoint": 300,
+   "status": "TIMEOUT",
+   "rank_nodes": 41861120,
+   "coordinate_nodes": null
+  },
+  {
+   "s": 3,
+   "clique": 4,
+   "types": [
+    8,
+    11,
+    14,
+    17
+   ],
+   "positive_endpoint": 243,
+   "status": "exact",
+   "rank_nodes": 12994223,
+   "coordinate_nodes": 296059556
+  },
+  {
+   "s": 3,
+   "clique": 5,
+   "types": [
+    2,
+    11,
+    13,
+    16
+   ],
+   "positive_endpoint": 299,
+   "status": "TIMEOUT",
+   "rank_nodes": 43122688,
+   "coordinate_nodes": null
+  },
+  {
+   "s": 3,
+   "clique": 6,
+   "types": [
+    3,
+    11,
+    12,
+    15
+   ],
+   "positive_endpoint": 264,
+   "status": "TIMEOUT",
+   "rank_nodes": 52920320,
+   "coordinate_nodes": null
+  },
+  {
+   "s": 3,
+   "clique": 7,
+   "types": [
+    1,
+    12,
+    16,
+    18
+   ],
+   "positive_endpoint": 244,
+   "status": "exact",
+   "rank_nodes": 9888586,
+   "coordinate_nodes": 293383996
+  },
+  {
+   "s": 3,
+   "clique": 8,
+   "types": [
+    6,
+    7,
+    8,
+    14
+   ],
+   "positive_endpoint": 243,
+   "status": "exact",
+   "rank_nodes": 12994223,
+   "coordinate_nodes": 296059556
+  },
+  {
+   "s": 3,
+   "clique": 9,
+   "types": [
+    1,
+    2,
+    4,
+    16
+   ],
+   "positive_endpoint": 244,
+   "status": "exact",
+   "rank_nodes": 9888586,
+   "coordinate_nodes": 293383996
+  },
+  {
+   "s": 3,
+   "clique": 10,
+   "types": [
+    4,
+    8,
+    9,
+    17
+   ],
+   "positive_endpoint": 308,
+   "status": "TIMEOUT",
+   "rank_nodes": 46743552,
+   "coordinate_nodes": null
+  },
+  {
+   "s": 3,
+   "clique": 11,
+   "types": [
+    4,
+    5,
+    7,
+    19
+   ],
+   "positive_endpoint": 229,
+   "status": "TIMEOUT",
+   "rank_nodes": 54837248,
+   "coordinate_nodes": null
+  },
+  {
+   "s": 4,
+   "clique": 0,
+   "types": [
+    0,
+    1,
+    7,
+    18
+   ],
+   "positive_endpoint": 301,
+   "status": "TIMEOUT",
+   "rank_nodes": 46268416,
+   "coordinate_nodes": null
+  },
+  {
+   "s": 4,
+   "clique": 1,
+   "types": [
+    0,
+    3,
+    9,
+    15
+   ],
+   "positive_endpoint": 337,
+   "status": "TIMEOUT",
+   "rank_nodes": 37896192,
+   "coordinate_nodes": null
+  },
+  {
+   "s": 4,
+   "clique": 2,
+   "types": [
+    5,
+    10,
+    13,
+    19
+   ],
+   "positive_endpoint": 350,
+   "status": "TIMEOUT",
+   "rank_nodes": 47595520,
+   "coordinate_nodes": null
+  },
+  {
+   "s": 4,
+   "clique": 3,
+   "types": [
+    6,
+    10,
+    12,
+    14
+   ],
+   "positive_endpoint": 300,
+   "status": "TIMEOUT",
+   "rank_nodes": 41746432,
+   "coordinate_nodes": null
+  },
+  {
+   "s": 4,
+   "clique": 4,
+   "types": [
+    8,
+    11,
+    14,
+    17
+   ],
+   "positive_endpoint": 245,
+   "status": "exact",
+   "rank_nodes": 17416996,
+   "coordinate_nodes": 410616261
+  },
+  {
+   "s": 4,
+   "clique": 5,
+   "types": [
+    2,
+    11,
+    13,
+    16
+   ],
+   "positive_endpoint": 299,
+   "status": "TIMEOUT",
+   "rank_nodes": 43253760,
+   "coordinate_nodes": null
+  },
+  {
+   "s": 4,
+   "clique": 6,
+   "types": [
+    3,
+    11,
+    12,
+    15
+   ],
+   "positive_endpoint": 264,
+   "status": "TIMEOUT",
+   "rank_nodes": 52871168,
+   "coordinate_nodes": null
+  },
+  {
+   "s": 4,
+   "clique": 7,
+   "types": [
+    1,
+    12,
+    16,
+    18
+   ],
+   "positive_endpoint": 244,
+   "status": "exact",
+   "rank_nodes": 9888589,
+   "coordinate_nodes": 293384010
+  },
+  {
+   "s": 4,
+   "clique": 8,
+   "types": [
+    6,
+    7,
+    8,
+    14
+   ],
+   "positive_endpoint": 245,
+   "status": "exact",
+   "rank_nodes": 17416996,
+   "coordinate_nodes": 410616261
+  },
+  {
+   "s": 4,
+   "clique": 9,
+   "types": [
+    1,
+    2,
+    4,
+    16
+   ],
+   "positive_endpoint": 244,
+   "status": "exact",
+   "rank_nodes": 9888589,
+   "coordinate_nodes": 293384010
+  },
+  {
+   "s": 4,
+   "clique": 10,
+   "types": [
+    4,
+    8,
+    9,
+    17
+   ],
+   "positive_endpoint": 308,
+   "status": "TIMEOUT",
+   "rank_nodes": 46612480,
+   "coordinate_nodes": null
+  },
+  {
+   "s": 4,
+   "clique": 11,
+   "types": [
+    4,
+    5,
+    7,
+    19
+   ],
+   "positive_endpoint": 229,
+   "status": "TIMEOUT",
+   "rank_nodes": 55296000,
+   "coordinate_nodes": null
+  },
+  {
+   "s": 5,
+   "clique": 0,
+   "types": [
+    0,
+    1,
+    7,
+    18
+   ],
+   "positive_endpoint": 301,
+   "status": "TIMEOUT",
+   "rank_nodes": 46235648,
+   "coordinate_nodes": null
+  },
+  {
+   "s": 5,
+   "clique": 1,
+   "types": [
+    0,
+    3,
+    9,
+    15
+   ],
+   "positive_endpoint": 337,
+   "status": "TIMEOUT",
+   "rank_nodes": 38354944,
+   "coordinate_nodes": null
+  },
+  {
+   "s": 5,
+   "clique": 2,
+   "types": [
+    5,
+    10,
+    13,
+    19
+   ],
+   "positive_endpoint": 350,
+   "status": "TIMEOUT",
+   "rank_nodes": 47742976,
+   "coordinate_nodes": null
+  },
+  {
+   "s": 5,
+   "clique": 3,
+   "types": [
+    6,
+    10,
+    12,
+    14
+   ],
+   "positive_endpoint": 300,
+   "status": "TIMEOUT",
+   "rank_nodes": 42958848,
+   "coordinate_nodes": null
+  },
+  {
+   "s": 5,
+   "clique": 4,
+   "types": [
+    8,
+    11,
+    14,
+    17
+   ],
+   "positive_endpoint": 245,
+   "status": "exact",
+   "rank_nodes": 35850697,
+   "coordinate_nodes": 789946772
+  },
+  {
+   "s": 5,
+   "clique": 5,
+   "types": [
+    2,
+    11,
+    13,
+    16
+   ],
+   "positive_endpoint": 282,
+   "status": "TIMEOUT",
+   "rank_nodes": 52068352,
+   "coordinate_nodes": null
+  },
+  {
+   "s": 5,
+   "clique": 6,
+   "types": [
+    3,
+    11,
+    12,
+    15
+   ],
+   "positive_endpoint": 264,
+   "status": "TIMEOUT",
+   "rank_nodes": 52494336,
+   "coordinate_nodes": null
+  },
+  {
+   "s": 5,
+   "clique": 7,
+   "types": [
+    1,
+    12,
+    16,
+    18
+   ],
+   "positive_endpoint": 252,
+   "status": "exact",
+   "rank_nodes": 20099027,
+   "coordinate_nodes": 607961085
+  },
+  {
+   "s": 5,
+   "clique": 8,
+   "types": [
+    6,
+    7,
+    8,
+    14
+   ],
+   "positive_endpoint": 245,
+   "status": "exact",
+   "rank_nodes": 35850697,
+   "coordinate_nodes": 789946772
+  },
+  {
+   "s": 5,
+   "clique": 9,
+   "types": [
+    1,
+    2,
+    4,
+    16
+   ],
+   "positive_endpoint": 252,
+   "status": "exact",
+   "rank_nodes": 20099027,
+   "coordinate_nodes": 607961085
+  },
+  {
+   "s": 5,
+   "clique": 10,
+   "types": [
+    4,
+    8,
+    9,
+    17
+   ],
+   "positive_endpoint": 308,
+   "status": "TIMEOUT",
+   "rank_nodes": 47136768,
+   "coordinate_nodes": null
+  },
+  {
+   "s": 5,
+   "clique": 11,
+   "types": [
+    4,
+    5,
+    7,
+    19
+   ],
+   "positive_endpoint": 229,
+   "status": "TIMEOUT",
+   "rank_nodes": 55394304,
+   "coordinate_nodes": null
+  },
+  {
+   "s": 6,
+   "clique": 0,
+   "types": [
+    0,
+    1,
+    7,
+    18
+   ],
+   "positive_endpoint": 301,
+   "status": "TIMEOUT",
+   "rank_nodes": 46612480,
+   "coordinate_nodes": null
+  }
+ ],
+ "free": [
+  {
+   "K": 4,
+   "d": 1,
+   "endpoint": 538,
+   "ranks": 40,
+   "period": 39,
+   "isolated": 35,
+   "min_lost": 7
+  },
+  {
+   "K": 4,
+   "d": 2,
+   "endpoint": 858,
+   "ranks": 51,
+   "period": 51,
+   "isolated": 45,
+   "min_lost": 6
+  },
+  {
+   "K": 5,
+   "d": 1,
+   "endpoint": 1217,
+   "ranks": 66,
+   "period": 66,
+   "isolated": 57,
+   "min_lost": 6
+  }
+ ]
+}
