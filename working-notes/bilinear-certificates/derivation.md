@@ -1,6 +1,6 @@
 # 二集合の対数平均と有理数証明書
 
-有理数で再検証できるのは下表の5件の行列不等式と、それらから計算する二つの係数である。以下の解析的補題は著者草稿で、独立査読を経ていない。特に二集合へのモーメント不等式の移行は仮定として読み、二つの漸近評価はその移行が成り立つ場合に限る。[検証状況](README.md)
+この節の定理 B では $e_i=b_i-a_i$ と $A_e=\{a_i:e_i=e\}$ を使う。前版の $A\cap(B-e)$ は他順位の一致も拾うため、二つの系の集中度を与えない。例えば $A=(0,1,4),B=(1,2,4)$ では $A_0=\{4\}$ だが $A\cap B=\{1,4\}$。$A_e\subseteq A\cap(B-e)$ により Bessel の下界は順位別の質量に弱めても成り立つ。以下の全ての $M_T^2$ と $S_{2,T}$ はこの順位別の量を表す。全交差で成り立つ別の分散評価については[定理 A](variance.md)を参照。
 
 #### 設定と基本構造（二集合の混合和）
 
@@ -16,7 +16,7 @@ $$Y_i^{(A)}(\theta) = (L_i(D) X_t)(1,\theta), \qquad Y_j^{(B)}(\theta) = (L_j(D)
 
 #### 三つの補題
 
-1. **多ずれ同時 Bessel 下界（補題 1.2）**：任意の有限ずれ集合 $E \subset \mathbb{Z}$ と各 $e \in E$ に対する重み $m_e(t) := (2t)^{1/2}\sum_{a \in A \cap (B-e)} e^{-2ta}$、$m_{T,e} := L_T(m_e(t))$、$M_T^2 := \sum_{e \in E} m_{T,e}^2$ を置く。任意の線形結合 $H = \sum_{i,j} \alpha_{ij} Z_{ij}$ に対し、$0 \le q_t \le 1$ より $q_t^2 \le q_t$、したがって周波数 $-e$（$e \in E$）での Bessel 不等式と $u \in [T, 2T]$ の Cauchy–Schwarz、さらに $L_j(t(a+e)) = L_j(ta) + O_{j,e}(t(1+(ta)^{j-1}))$ と $1 - q_t$ の除外誤差 $O_{i,j}(t^{1/8})$ より
+1. **多ずれ同時 Bessel 下界（補題 1.2）**：順位差に現れるずれを含む有限集合 $E \subset \mathbb{Z}$ と各 $e \in E$ に対する重み $m_e(t) := (2t)^{1/2}\sum_{a \in A_e} e^{-2ta}$、$m_{T,e} := L_T(m_e(t))$、$M_T^2 := \sum_{e \in E} m_{T,e}^2$ を置く。任意の線形結合 $H = \sum_{i,j} \alpha_{ij} Z_{ij}$ に対し、$0 \le q_t \le 1$ より $q_t^2 \le q_t$、したがって周波数 $-e$（$e \in E$）での Bessel 不等式と $u \in [T, 2T]$ の Cauchy–Schwarz、さらに $L_j(t(a+e)) = L_j(ta) + O_{j,e}(t(1+(ta)^{j-1}))$ と $1 - q_t$ の除外誤差 $O_{i,j}(t^{1/8})$ より
    $$E_T |H|^2 \ge \left(\sum_i \alpha_{ii}\gamma_i\right)^2 M_T^2 - O_{\alpha,E,K}(1/T).$$
    また $C_T^{\mathrm{bi}} := E_T |Z_{00}|^2 \le L_T(\beta_t - \alpha_t^2 - b_t^2) + O_K(e^{-T/4}) \le V_T + o(1)$（ここで $V_T := L_T(\beta_t - \alpha_t^2)$）。
 
@@ -35,7 +35,7 @@ $$Y_i^{(A)}(\theta) = (L_i(D) X_t)(1,\theta), \qquad Y_j^{(B)}(\theta) = (L_j(D)
 
 #### 定理 B（双線形 Hesse Bochner 証明書：$K \le 5$ 改良と $K \le 7$ 二集合摂動安定性）
 
-**構成原理**：次数 $d \in \{2, 3\}$ において Hesse §4.1–4.2 と同様に最高対角 $(d, d)$ を基底から除き、対称基底の $J = \{(j, d)+(d, j) : 0 \le j < d\}$ と反対称基底の $J^- = \{(j, d)-(d, j) : 0 \le j < d\}$ 上の Gram 小行列を**有理数として厳密一致**させる（$W_{\mathrm{anti}}|_{J,J} = W_{\mathrm{sym}}|_{J,J}$）。これにより最高偶次数 $p = 2d$ の項が恒等的に零となり、任意の有理行列証明書 $(W_{\mathrm{sym}}, W_{\mathrm{anti}}, c_0, \lambda)$ で $c_0 E_{00} - M_{\mathrm{even}} \succeq 0$ かつ $\mathrm{diag}(\lambda) - M_{\mathrm{odd}} \succeq 0$ を満たすものは、有界順位差 $|b_i - a_i| \le d_0$ を持つ二集合対 $(A, B)$ に対し、前節の解析的補題とその誤差評価を仮定すると次を与える：
+**構成原理**：次数 $d \in \{2, 3\}$ において Hesse §4.1–4.2 と同様に最高対角 $(d, d)$ を基底から除き、対称基底の $J = \{(j, d)+(d, j) : 0 \le j < d\}$ と反対称基底の $J^- = \{(j, d)-(d, j) : 0 \le j < d\}$ 上の Gram 小行列を**有理数として厳密一致**させる（$W_{\mathrm{anti}}|_{J,J} = W_{\mathrm{sym}}|_{J,J}$）。これにより最高偶次数 $p = 2d$ の項が恒等的に零となり、任意の有理行列証明書 $(W_{\mathrm{sym}}, W_{\mathrm{anti}}, c_0, \lambda)$ で $c_0 E_{00} - M_{\mathrm{even}} \succeq 0$ かつ $\mathrm{diag}(\lambda) - M_{\mathrm{odd}} \succeq 0$ を満たすものは、有界順位差 $|b_i - a_i| \le d_0$ を持つ二集合対 $(A, B)$ に対し、前節の解析的補題とその誤差評価により次を与える：
 $$C_T^{\mathrm{bi}} \ge B_{\mathrm{eff}} M_T^2 - O_{\mathrm{eff}} L_T\!\left(\mathbb{E}_t[r_{\mathrm{diff}}^2]\right) - O_{d_0,K}(1/T).$$
 
 **純有理検算済み証明書一覧**（`bilinear_certs.json` に全有理係数を保存、独立純有理検算器 `verify_k7_exact.py` で5件を確認）：
@@ -48,7 +48,7 @@ $$C_T^{\mathrm{bi}} \ge B_{\mathrm{eff}} M_T^2 - O_{\mathrm{eff}} L_T\!\left(\ma
 | `R8_deg2` | deg 2（3+3 行） | $8.00$ | $\ge 1.01219895$ | $1.01785947$ | $0.00070757$ | **純有理検算 PASS** |
 | `R8_deg3` | deg 3（6+7 行） | $8.00$ | $\ge 1.01117749$ | $1.01806244$ | $0.00086062$ | **純有理検算 PASS** |
 
-**解析的補題を仮定した二つの系（被覆と有界順位差の下）（対数ずれ集中度 $S_{2,T} := M_T^2 / L_T(\alpha_t)$ に対する厳密上界）**：
+**順位別質量に関する二つの系（被覆と有界順位差の下）（対数ずれ集中度 $S_{2,T} := M_T^2 / L_T(\alpha_t)$ に対する厳密上界）**：
 $A, B \subseteq \mathbb{N}_0$ は有界順位差 $|b_i - a_i| \le d_0$ を持ち、十分大きな $n$ で $1 \le r_{A,B}(n) \le K$ とする（$\alpha_t$ や色比率 $f_e/f_A$ の収束は仮定しない；収束する場合は $S_{2,T} \to S_2 = \sum_e p_e^2$）。
 
 1. **系 B1（$K \le 5$ の厳密改良）**

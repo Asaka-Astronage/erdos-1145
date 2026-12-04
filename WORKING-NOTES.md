@@ -19,3 +19,5 @@ Each entry links to its mathematical argument or computation. The notes record t
 上の補遺で格・ChatGPT 査読・独立検査・Lean の記載がない項目は、その段階を確認できていない。文献と仮定は各本文に示す。
 
 [Rational certificates for bounded rank displacement at caps five and seven](working-notes/bilinear-certificates/README.md)
+
+[Corrected matching-rank concentration bounds](working-notes/bilinear-certificates/README.md) · [Bilinear variance inequality for finite shifts](working-notes/bilinear-certificates/variance.md)

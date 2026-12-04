@@ -28,4 +28,6 @@ The [separate working draft on arbitrarily small square-root coefficients](RESEA
 
 [Working manuscripts, proofs, certificates, prior work and verification status](WORKING-NOTES.md)
 
-[Rational certificates for bounded rank displacement at caps five and seven](working-notes/bilinear-certificates/README.md)
+[Rational certificates for the matching-rank statistic at caps five and seven](working-notes/bilinear-certificates/README.md)
+
+[Corrected matching-rank concentration bounds](working-notes/bilinear-certificates/README.md) · [Bilinear variance inequality for finite shifts](working-notes/bilinear-certificates/variance.md)

@@ -1,0 +1,1 @@
+Variance coefficients verified. At zero shift the rank class is {4}, the full intersection is {1, 4}.
